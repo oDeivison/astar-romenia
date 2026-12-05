@@ -12,5 +12,4 @@ print()
 print('Valores ao longo do caminho:')
 mostrar_g_h_f(arad_a_bucharest)
 
-
 #Ao rodar, da pra perceber que em Timisoara passa dos 418
