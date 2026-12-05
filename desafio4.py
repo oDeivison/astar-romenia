@@ -40,3 +40,4 @@ for rodada in range(1, 7):
     mostrar_fronteira(fronteira)
     print('  explorados:', sorted(explorados))
     print()
+    
